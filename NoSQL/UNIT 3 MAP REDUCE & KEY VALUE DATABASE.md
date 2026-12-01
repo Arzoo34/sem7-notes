@@ -1,4 +1,4 @@
-- In map reduce programming, jobs (applications) are split into a set of map tasks and reduce tasks.
+- In map reduce programming jobs (applications) are split into a set of map tasks and reduce tasks.
 - Then these tasks are executed in a distributed fashion on Hadoop cluster.
 - Each task processes small subset of data that has been assigned to it.
 - There are two daemons associated with MapReduce Programming. A single master JobTracker per cluster and one slave TaskTracker per cluster-node.
